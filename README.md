@@ -1,4 +1,4 @@
-# Office Resource Booking System
+# Office Resource Booking System Batch 12
 
 ## About the Project
 The Office Resource Booking System is a proposed web-based application designed to simplify the reservation and management of office resources such as meeting rooms, projectors, laptops, printers, and conference equipment. It provides a centralized platform for checking availability, submitting booking requests, managing approvals, and maintaining booking records.
@@ -43,11 +43,11 @@ This repository includes:
 - ER Diagram
 
 ## Team Members
-- P. Roshini
-- P. Jyothi Varsha
-- P. Thulani
-- P. Keerthana
-- P. Alekhya
+- P. Roshini (@Roshini8P)
+- P. Jyothi Varsha (@JyothiVarsha)
+- P. Thulani (@thulanireddy)
+- P. Keerthana (@keerthanapasumarthi2)
+- P. Alekhya (@alekhyasripasupuleti35)
 
 ## Project Details
 **Course:** Software Engineering Laboratory  
