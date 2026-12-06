@@ -43,11 +43,12 @@ This repository includes:
 - ER Diagram
 
 ## Team Members
-- P. Roshini (@Roshini8P)
-- P. Jyothi Varsha (@JyothiVarsha)
-- P. Thulani (@thulanireddy)
-- P. Keerthana (@keerthanapasumarthi2)
-- P. Alekhya (@alekhyasripasupuleti35)
+
+- [P. Roshini](https://github.com/Roshini8P)
+- [P. Jyothi Varsha](https://github.com/JyothiVarsha)
+- [P. Thulani](https://github.com/thulanireddy)
+- [P. Keerthana](https://github.com/keerthanapasumarthi2)
+- [P. Alekhya](https://github.com/alekhyasripasupuleti35)
 
 ## Project Details
 **Course:** Software Engineering Laboratory  
