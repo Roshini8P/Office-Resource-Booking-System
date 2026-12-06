@@ -47,7 +47,7 @@ This repository includes:
 - [P. Roshini](https://github.com/Roshini8P)
 - [P. Jyothi Varsha](https://github.com/JyothiVarsha)
 - [P. Thulani](https://github.com/thulanireddy)
-- [P. Keerthana](https://github.com/keerthanapasumarthi2)
+- [P. Keerthana](https://github.com/keerthanapasumarthi2-lgtm)
 - [P. Alekhya](https://github.com/alekhyasripasupuleti35)
 
 ## Project Details
